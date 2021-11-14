@@ -8,6 +8,28 @@
 
 This project is a prototype for Online E-commerce Website and it is not restricted to a certain premise. This has been implemented under the guidance of a university professor. This project is useful for any age of users.
 
+
+## Prepared By-
+2. Md Faisal - 1821725042
+
+## 1.4 Product Scope
+
+We have designed a web application called "The Alpha Store" online Platform for the consumers to sell particular products via the internet. The web application will run on a central server with each user having a remote user interface through a web browser to interact with it. The prime objective of the web application is to give service to the consumer without hassle with great trust.
+
+The web application will allow users to create a secure account to become a customer and profile management facility where customers can reset the password, update the shipping address. There will be an admin who can manage the whole site according to the requirements. 
+
+The web application provides the customer to search, browse, select and add products according to choice. There will be a shopping cart where the customer can add, update, remove multiple categories of products. The checkout page will help the user to pay online through the payment gateway with the popular E-wallets.
+
+The seller can manage his profile and offer different items that will appear according to the latest update on the home page. There will be a feedback mechanism where customers can give reviews on the specific products as well as the sellers. The system will not provide any kind of promotional code for the customers.
+
+## 2.1 User Classes and Characteristics
+
+Typically, the user can be anyone who has access to the internet and web browser. Here, the primary-class user called Admin will have overall control of the site. The Admin permit access functionally likes, adding new users, resetting the password, updating and deleting the products. The secondary user class might be one or more that will get permission from the primary user for specific tasks. The customers are specific users those access for taking the services.
+
+## 2.2 User Needs
+The user should be familiar with the Internet and know-how to access and browse with devices and accessories. The user must know about the basic concepts likes, Shopping cart, Checking out, Transaction, and how to access the web. Here, We have assumed that the users are known to buy the products online
+
+
 ## 3. Requirements
 ## 3.1 Functional Requirements 
 
