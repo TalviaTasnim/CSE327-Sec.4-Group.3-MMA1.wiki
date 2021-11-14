@@ -2,6 +2,7 @@
 
 ## Prepared By- 
 1. Talvia Tasnim Prante - 1711206042
+2. Md Faisal - 1821725042
 
 
 ## 1.3 Intended Use
@@ -9,8 +10,6 @@
 This project is a prototype for Online E-commerce Website and it is not restricted to a certain premise. This has been implemented under the guidance of a university professor. This project is useful for any age of users.
 
 
-## Prepared By-
-2. Md Faisal - 1821725042
 
 ## 1.4 Product Scope
 
