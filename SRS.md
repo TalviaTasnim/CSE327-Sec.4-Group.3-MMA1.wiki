@@ -3,6 +3,7 @@
 ## Prepared By- 
 1. Talvia Tasnim Prante - 1711206042
 2. Md Faisal - 1821725042
+3. Md.Jobayer Rahaman - 1822189642
 
 
 ## 1.3 Intended Use
@@ -21,12 +22,29 @@ The web application provides the customer to search, browse, select and add prod
 
 The seller can manage his profile and offer different items that will appear according to the latest update on the home page. There will be a feedback mechanism where customers can give reviews on the specific products as well as the sellers. The system will not provide any kind of promotional code for the customers.
 
+## 1.5 Risk Definitions
+
+We must bear in mind that every work has some risks. We must ensure that this system is secure from any malicious assault that may cause the system's intended functionality to be disrupted. Here are some significant dangers to be aware of and what you can do to mitigate them:
+
+The database may get crushed at any certain time due to a virus or operating system failure. Therefore it is required to take the database backup so that the database is not lost. 
+
+To begin with, everyone is probably aware of the dangers posed by hackers. Hackers might access to sell data, steal payment information, hold websites for ransom, or install malware.
+
+There may be multiple administrators creating the project, all of them will have the right to create changes to the system. But the members or other users cannot do changes. The quality of the database is maintained in such a way so that it can be very user-friendly to all the users of the database
+
+The system will use a secured database.  Normal users can just read information but they cannot edit or modify anything except their personal and some other information.  The system will have different types of users and every user has access constraints.
+
+
 ## 2.1 User Classes and Characteristics
 
 Typically, the user can be anyone who has access to the internet and web browser. Here, the primary-class user called Admin will have overall control of the site. The Admin permit access functionally likes, adding new users, resetting the password, updating and deleting the products. The secondary user class might be one or more that will get permission from the primary user for specific tasks. The customers are specific users those access for taking the services.
 
 ## 2.2 User Needs
 The user should be familiar with the Internet and know-how to access and browse with devices and accessories. The user must know about the basic concepts likes, Shopping cart, Checking out, Transaction, and how to access the web. Here, We have assumed that the users are known to buy the products online
+
+## 2.5 Assumptions
+
+The coding should be error-free. The system should be user-friendly so that it is easy to use for the users. The system should have more capacity and provide fast access to the database. The system should provide a search facility and support quick transactions. The E-commerce System is running twenty-four hours a day. The users may access from any computer that has internet browsing capabilities and an internet connection. The user must have their correct usernames and passwords to enter into their online accounts and do actions.
 
 
 ## 3. Requirements
