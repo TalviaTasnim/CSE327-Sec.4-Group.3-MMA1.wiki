@@ -5,6 +5,7 @@
 2. Md Faisal - 1821725042
 3. Md.Jobayer Rahaman - 1822189642
 4. Md.Ashraf Uzzaman - 1721789642
+5. Sanjida Khan - 1631713649
 
 
 ## 1.1 Purpose
@@ -48,7 +49,19 @@ The system will use a secured database.  Normal users can just read information 
 Typically, the user can be anyone who has access to the internet and web browser. Here, the primary-class user called Admin will have overall control of the site. The Admin permit access functionally likes, adding new users, resetting the password, updating and deleting the products. The secondary user class might be one or more that will get permission from the primary user for specific tasks. The customers are specific users those access for taking the services.
 
 ## 2.2 User Needs
-The user should be familiar with the Internet and know-how to access and browse with devices and accessories. The user must know about the basic concepts likes, Shopping cart, Checking out, Transaction, and how to access the web. Here, We have assumed that the users are known to buy the products online
+The user should be familiar with the Internet and know-how to access and browse with devices and accessories. The user must know about the basic concepts likes, Shopping cart, Checking out, Transaction, and how to access the web. Here, We have assumed that the users are known to buy the products online.
+## 2.3 Operating Environment
+ Operating environment for the Ecommerce service is as listed below.
+• Operating system: Any kind of OS which supports browsing. 
+• Database: MySQL. 
+• Platform: Python, Django Framework.
+
+## 2.4 Constraints 
+• We have to develop the application in Python language. 
+• The developed system must work in the client’s operating environment, which is Windows. 
+• We have to finish the project within 4 months.
+
+
 
 ## 2.5 Assumptions
 
