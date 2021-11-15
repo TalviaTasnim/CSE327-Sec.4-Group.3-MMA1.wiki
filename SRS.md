@@ -4,11 +4,19 @@
 1. Talvia Tasnim Prante - 1711206042
 2. Md Faisal - 1821725042
 3. Md.Jobayer Rahaman - 1822189642
+4. Md.Ashraf Uzzaman - 1721789642
 
+
+## 1.1 Purpose
+With the evolution of technology and the wave of digitalization, more and more businesses are adapting to tech evolutions. It will be easy to have a system with the facilities of buying and getting desirable products with just one click. That would be a bigger option for those who don’t want to go outside and shopping. Our target is by the help of the technology we will build a system where a user can come and browse all the products and get all the reviews and descriptions related to products. Then buy them keep the products in Wishlist and also the purchase will be online. If anyone want to discard any product, he/she can. The user can give reviews and personal comments too. 
+
+## 1.2 Intended audience
+All the developers and group partners are the main persons who will view this SRS. The developers man the group partners, there will be a tester our faculty, there will be a moderator our TA, all of them will be the Intended audiences for the SRS. 
+  
 
 ## 1.3 Intended Use
 
-This project is a prototype for Online E-commerce Website and it is not restricted to a certain premise. This has been implemented under the guidance of a university professor. This project is useful for any age of users.
+This project is a prototype for an Online E-commerce Website and it is not restricted to a certain premise. This has been implemented under the guidance of a university professor. This project is useful for any age of user.
 
 
 
@@ -54,16 +62,16 @@ The coding should be error-free. The system should be user-friendly so that it i
 
 **Card-**
 
-As a user, user can login in to the website using an valid email address, entering name and a password.
+As a user, the user can log in to the website using a valid email address, entering a name and a password.
 Confirmation
 
 **Acceptance Criterion 1 (success):**
 
-Given that the email was valid and the password was strong, user will be able to login into the website. 
+Given that the email was valid and the password was strong, the user will be able to login into the website. 
 
 **Acceptance Criterion 2 (Failure):**
 
-Given that the email is not valid, user will not be able to login into the website.
+Given that the email is not valid, the user will not be able to login into the website.
 
 ### Feature #2 - Logout
 
