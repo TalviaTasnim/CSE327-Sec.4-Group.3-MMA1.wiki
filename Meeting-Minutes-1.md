@@ -13,6 +13,7 @@ Python Programming language is selected for the project.
 ## Actions:
 
 Research about at least two coding standard.
+
 Came up with at least one Documentation tool.
 
 | __Actions__              | __Allocated Team Member(s)__ | __Deadline__ |
