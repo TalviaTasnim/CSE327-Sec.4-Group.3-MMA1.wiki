@@ -1,4 +1,4 @@
-**Prepared By: **
+**Prepared By:**
 
 **Talvia Tasnim Prante - 1711206042**
 
