@@ -18,5 +18,5 @@ Came up with at least one Documentation tool.
 
 | __Actions__              | __Allocated Team Member(s)__ | __Deadline__ |
 |--------------------------|------------------------------|--------------|
-| Research Coding Standard |JR, AU                        | 17.11.2021    |
+| Research Coding Standard |TT                      | 17.11.2021    |
 | Documentation Tool       | TT, FL                    | 17.11.2021   |
