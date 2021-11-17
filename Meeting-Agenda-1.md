@@ -4,20 +4,19 @@ Date/Location: 16-November-2021 at 11:00 pm
 Place: Online (Google meet)
 
    # Information Updates/Reminders
-   =============================
+   
    1.The next 6 weeks, we are going to work on a project.
    2.Everyone should be able to use git, GitHub wiki’s, Trello, Slack.
 
    # Decisions Needed
-   ================
+  
 
    1.Decision about the programming language that the team will use in the project.
 
    2.Decision about the frameworks (for implementation purposes) that the team will use in the project.
 
    # General Items
-   =============
-
+   
   1.Need a Trello board created for this project and team. Actions and other details will be posted there. Columns used need to be decided. Someone 
   needs to create and invite other team members.
 
