@@ -1,4 +1,4 @@
-**# Meeting Agenda 1 **
+# Meeting Agenda 1
 
 Date/Location: 16-November-2021 at 11:00 pm 
 Place: Online (Google meet)
