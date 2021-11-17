@@ -20,6 +20,7 @@ productId
 for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention).
 
 Examples:
+
  is_student = True
 
 ### Constants Name:
