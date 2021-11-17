@@ -6,6 +6,7 @@ Place: Online (Google meet)
    # Information Updates/Reminders
    
    1.The next 6 weeks, we are going to work on a project.
+
    2.Everyone should be able to use git, GitHub wiki’s, Trello, Slack.
 
    # Decisions Needed
