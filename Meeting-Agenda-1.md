@@ -1,7 +1,13 @@
 # Meeting Agenda 1
 
-Date/Location: 16-November-2021 at 11:00 pm 
-Place: Online (Google meet)
+Prepared By: 
+### 
+Md.Jobayer Rahaman - 1822189642
+             
+Md.Ashraf Uzzaman - 1721789642
+
+**Date/Location: 16-November-2021 at 11:00 pm**
+**Place: Online (Google meet)**
 
    # Information Updates/Reminders
    
