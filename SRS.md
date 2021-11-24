@@ -1,4 +1,4 @@
-# Software Requirements Specification for E-commerce Website
+# Software Requirements Specification for E-commerce Webapplication
 
 ## Prepared By- 
 1. Talvia Tasnim Prante - 1711206042
