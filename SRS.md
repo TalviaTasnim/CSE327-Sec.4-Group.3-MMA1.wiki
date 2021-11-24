@@ -80,11 +80,13 @@ Confirmation
 
 **Acceptance Criterion 1 (success):**
 
-Given that the email was valid and the password was strong, the user will be able to login into the website. 
+1. Given that the email was valid and the password was strong, the user will be able to login into the website. 
+2. Given that internet connection is stable, user will be able to login. 
 
 **Acceptance Criterion 2 (Failure):**
 
-Given that the email is not valid, the user will not be able to login into the website.
+1. Given that the email is not valid, the user will not be able to login into the website.
+2. Given that internet connection is unstable, user will not be able to login.
 
 ### Feature #2 - Logout
 
