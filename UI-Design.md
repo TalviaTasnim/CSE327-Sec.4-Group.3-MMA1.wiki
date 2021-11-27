@@ -8,5 +8,13 @@
 ![259000719_1527159824284817_5599641044555105657_n](https://user-images.githubusercontent.com/60611235/143609462-69ffc1ba-e5b5-427c-8b58-2e77c04bcc79.jpg)
 
 
-##User Login Page
+## User Login Page
 ![](https://github.com/TalviaTasnim/CSE327-Sec.4-Group.3-MMA1/blob/mdfaisal/User%20Interface%20Design/images/log%20in%20page%20.jpg?raw=true)
+
+
+## user Registration Page
+![](https://github.com/TalviaTasnim/CSE327-Sec.4-Group.3-MMA1/blob/mdfaisal/User%20Interface%20Design/images/registration%20page.jpg?raw=true)
+
+## User Dashboard Page
+![](https://github.com/TalviaTasnim/CSE327-Sec.4-Group.3-MMA1/blob/mdfaisal/User%20Interface%20Design/images/user%20dashboard.jpg?raw=true)
+
