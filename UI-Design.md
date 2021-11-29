@@ -21,7 +21,8 @@
 ![258116745_4515438718576698_8071293262415161204_n](https://user-images.githubusercontent.com/60611235/143609307-10ff9156-ac3f-43fc-983c-775417b769d2.jpg)
 
 ## Shipping Information
-![259000719_1527159824284817_5599641044555105657_n](https://user-images.githubusercontent.com/60611235/143609462-69ffc1ba-e5b5-427c-8b58-2e77c04bcc79.jpg)
+![shipping address](https://user-images.githubusercontent.com/60611235/143893301-7dd18064-1082-4ff3-b926-5a0c2053fd67.PNG)
+
 
 
 ## User Login Page
