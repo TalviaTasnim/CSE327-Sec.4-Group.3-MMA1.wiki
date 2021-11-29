@@ -18,7 +18,7 @@
 ![](https://github.com/TalviaTasnim/CSE327-Sec.4-Group.3-MMA1/blob/mdfaisal/User%20Interface%20Design/images/user%20dashboard.jpg?raw=true)
 
 ## Checkout Page
-![258116745_4515438718576698_8071293262415161204_n](https://user-images.githubusercontent.com/60611235/143609307-10ff9156-ac3f-43fc-983c-775417b769d2.jpg)
+![checkoutpage](https://user-images.githubusercontent.com/60611235/143893471-b04d49fe-d7dd-44e5-ac9b-dffdcaf1448d.PNG)
 
 ## Shipping Information
 ![shipping address](https://user-images.githubusercontent.com/60611235/143893301-7dd18064-1082-4ff3-b926-5a0c2053fd67.PNG)
