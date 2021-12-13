@@ -3,6 +3,10 @@
 ## Attendees:
 Talvia Tasnim Prante - 1711206042
 
+Md Faisal - 1821725042
+
+Md.Jobayer Rahaman - 1822189642
+
 ## Start Time: 8.00 PM
 
 ## End Time: 8.30 PM
