@@ -5,11 +5,12 @@
 The next 3-4 weeks, we are going to work on a project.
 
 ## Decisions Needed
-* Decision about the Coding Standard that the team will be using in the project.
-* Decision about the Documentation Tool that the team will use in the project.
+* No decisions needed for this meeting.
 
 ## General Items
 
-Everyone needs to install Pycharm or Sublime. 
+* Allocate two members to create Use case diagram.
 
-As per documentation tool suggests, everyone should install the documentation tool in their application.
+* Allocate two members to complete the Use case details.
+
+* Since our project does not require Database scheme, so skipping this part.
