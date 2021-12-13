@@ -17,4 +17,4 @@ Md.Jobayer Rahaman - 1822189642
 |--------------------------|------------------------------|--------------|
 |Checkout page, shipping 
 address page               | TT                           | 02/01/2022   |
-|Login page,register page | TT                           | 02/01/2022  |
+|Login page,register page  | FL                           | 02/01/2022   |
