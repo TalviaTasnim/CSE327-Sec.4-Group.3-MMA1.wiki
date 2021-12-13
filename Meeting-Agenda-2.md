@@ -1,4 +1,4 @@
-**Date/Location: 05-December-2021 at 08:00 PM in Google Meet**
+**Date/Location: 25-November-2021 at 08:00 PM in Google Meet**
 
 ## Information Updates/Reminders
 
